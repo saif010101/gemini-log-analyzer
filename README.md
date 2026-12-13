@@ -65,5 +65,5 @@ A HackDay Arranged by CNCF Peshawar x MLH and hosted at FAST NUCES Peshawar Camp
 My Team Members:
 
 - Muhammad Ammar Zia
-- Lariab Waheed
+- Laraib Waheed
 - Fizza
