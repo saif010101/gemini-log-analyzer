@@ -56,3 +56,14 @@ Open the URL printed by Vite (typically `http://localhost:5173`). Vite proxies `
   - `GET /api/k8s/pods/:name` — Inspect a pod (`?namespace=default`)
   - `GET /api/k8s/pods/:name/logs` — Fetch pod logs (`?namespace=default&container=...&tail=200`)
   - `POST /api/k8s/pods/:name/analyze` — Analyze pod logs with Gemini
+
+
+## Hackathon details
+
+A HackDay Arranged by CNCF Peshawar x MLH and hosted at FAST NUCES Peshawar Campus.
+
+My Team Members:
+
+- Muhammad Ammar Zia
+- Lariab Waheed
+- Fizza
